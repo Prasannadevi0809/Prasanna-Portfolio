@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prasanna Devi | AWS Cloud Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="templatemo-nexaverse.css">
+</head>
+
+<body>
+
+    <!-- Loading -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-ring"></div>
+        <div class="loading-text">Loading Portfolio...</div>
+    </div>
+
+    <!-- Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="grid-overlay"></div>
+
+    <!-- Main -->
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header" id="mainHeader">
+
+            <div class="logo">
+                <svg viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00f0ff"/>
+                            <stop offset="100%" style="stop-color:#ff00d4"/>
+                        </linearGradient>
+                    </defs>
+
+                    <polygon points="50,5 95,30 95,70 50,95 5,70 5,30"
+                        fill="none"
+                        stroke="url(#logoGradient)"
+                        stroke-width="2"/>
+
+                    <circle cx="50" cy="50" r="12"
+                        fill="url(#logoGradient)"
+                        opacity="0.4"/>
+
+                    <circle cx="50" cy="50" r="6"
+                        fill="url(#logoGradient)"/>
+                </svg>
+            </div>
+
+            <h1 class="brand-name">PRASANNA DEVI</h1>
+
+            <p class="tagline">
+                AWS CLOUD ENGINEER
+            </p>
+        </div>
+
+        <!-- Menu -->
+        <div class="menu-grid" id="menuGrid">
+
+            <div class="menu-item initial-load" data-section="introduction">
+                <div class="menu-badge">IN</div>
+                <div class="menu-title">Introduction</div>
+            </div>
+
+            <div class="menu-item initial-load" data-section="skills">
+                <div class="menu-badge">SK</div>
+                <div class="menu-title">Skills</div>
+            </div>
+
+            <div class="menu-item initial-load" data-section="projects">
+                <div class="menu-badge">PJ</div>
+                <div class="menu-title">Projects</div>
+            </div>
+
+            <div class="menu-item initial-load" data-section="experience">
+                <div class="menu-badge">EX</div>
+                <div class="menu-title">Experience</div>
+            </div>
+
+            <div class="menu-item initial-load" data-section="certifications">
+                <div class="menu-badge">CF</div>
+                <div class="menu-title">Certifications</div>
+            </div>
+
+            <div class="menu-item initial-load" data-section="contact">
+                <div class="menu-badge">CT</div>
+                <div class="menu-title">Contact</div>
+            </div>
+
+        </div>
+
+        <!-- Sections -->
+        <div id="contentArea">
+
+            <!-- INTRO -->
+            <div class="content-section" id="introduction">
+
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>PRASANNA</h3>
+                        <p>AWS CLOUD ENGINEER</p>
+                    </div>
+                </div>
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="intro-hero">
+
+                    <div class="intro-hero-content">
+
+                        <span class="intro-badge">
+                            AWS Cloud Engineer
+                        </span>
+
+                        <h1 class="intro-headline">
+                            Building Secure <br>
+                            <span>Cloud Solutions</span>
+                        </h1>
+
+                        <p class="intro-subtext">
+                            AWS Cloud Engineer with hands-on experience in EC2,
+                            S3, IAM, VPC, Lambda, and CloudWatch. Passionate
+                            about creating scalable, secure, and cost-effective
+                            cloud infrastructures.
+                        </p>
+
+                        <div class="intro-cta-group">
+
+                            <a href="mailto:prasannadurai0908@gmail.com">
+                                <button class="intro-cta-primary">
+                                    Hire Me
+                                </button>
+                            </a>
+
+                            <a href="https://www.linkedin.com/" target="_blank">
+                                <button class="intro-cta-secondary">
+                                    LinkedIn
+                                </button>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="intro-hero-visual">
+
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">☁</span>
+                            <span class="card-text">AWS Cloud</span>
+                        </div>
+
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">🔒</span>
+                            <span class="card-text">Cloud Security</span>
+                        </div>
+
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">⚡</span>
+                            <span class="card-text">Serverless</span>
+                        </div>
+
+                        <div class="intro-orb"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Metrics -->
+                <div class="intro-metrics">
+
+                    <div class="metric-item">
+                        <span class="metric-value">3+</span>
+                        <span class="metric-label">AWS Projects</span>
+                    </div>
+
+                    <div class="metric-divider"></div>
+
+                    <div class="metric-item">
+                        <span class="metric-value">2+</span>
+                        <span class="metric-label">Years Experience</span>
+                    </div>
+
+                    <div class="metric-divider"></div>
+
+                    <div class="metric-item">
+                        <span class="metric-value">100+</span>
+                        <span class="metric-label">Tasks Delivered</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SKILLS -->
+            <div class="content-section" id="skills">
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">
+                        AWS | Cloud | Security | Monitoring
+                    </p>
+                </div>
+
+                <div class="intro-values">
+
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>AWS Services</h3>
+                        <p>
+                            EC2, S3, IAM, VPC, Lambda,
+                            CloudWatch, SNS
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>Cloud Security</h3>
+                        <p>
+                            IAM Policies, MFA,
+                            Least Privilege, Access Control
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Networking</h3>
+                        <p>
+                            VPC Architecture, Subnets,
+                            Route Tables, Security Groups
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROJECTS -->
+            <div class="content-section" id="projects">
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">
+                        AWS Hands-On Projects
+                    </p>
+                </div>
+
+                <div class="services-list">
+
+                    <div class="service-row">
+                        <div class="service-row-content">
+                            <h4>Secure AWS VPC Web Server</h4>
+
+                            <p>
+                                Configured custom VPC with public/private subnets,
+                                Internet Gateway, NAT Gateway, Route Tables,
+                                Security Groups, and EC2 deployment.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-row-content">
+                            <h4>VPC Endpoint with Amazon S3</h4>
+
+                            <p>
+                                Implemented secure private connectivity between
+                                EC2 and S3 without using public internet.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-row-content">
+                            <h4>CloudWatch Monitoring</h4>
+
+                            <p>
+                                Configured CloudWatch alarms and SNS notifications
+                                for EC2 monitoring and automation.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="content-section" id="experience">
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Experience</h2>
+                    <p class="section-subtitle">
+                        Professional Journey
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">
+                            Deploy and manage EC2 instances, configure S3 buckets,
+                            administer IAM users and policies, and assist in cloud
+                            infrastructure setup.
+                        </p>
+
+                        <div class="author-info">
+                            <h5>AWS Cloud Intern</h5>
+                            <p>Scope Tech Software Solutions</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">
+                            Processed insurance claims data, maintained SLA targets,
+                            and ensured documentation quality and compliance.
+                        </p>
+
+                        <div class="author-info">
+                            <h5>Process Associate</h5>
+                            <p>Genpact</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CERTIFICATIONS -->
+            <div class="content-section" id="certifications">
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Certifications</h2>
+                    <p class="section-subtitle">
+                        Learning & Growth
+                    </p>
+                </div>
+
+                <div class="intro-values">
+
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>AWS Cloud Practitioner Essentials</h3>
+                        <p>Skill Builder Certificate</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>AWS Internship</h3>
+                        <p>TN Skills & Scope Tech</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Solutions Architect</h3>
+                        <p>SAA-C03 Planned</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div class="content-section" id="contact">
+
+                <button class="back-btn" onclick="backToMenu()">
+                    ← Back to Menu
+                </button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Contact</h2>
+                    <p class="section-subtitle">
+                        Let's Connect
+                    </p>
+                </div>
+
+                <div class="glass-card" style="max-width:700px; margin:auto;">
+
+                    <p style="margin-bottom:20px;">
+                        📧 prasannadurai0908@gmail.com
+                    </p>
+
+                    <p style="margin-bottom:20px;">
+                        📱 6382289725
+                    </p>
+
+                    <p style="margin-bottom:20px;">
+                        💼 LinkedIn Profile
+                    </p>
+
+                    <p>
+                        💻 GitHub
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+  <script>
+
+window.addEventListener('load', () => {
+   setTimeout(() => {
+      document.getElementById('loadingScreen').classList.add('hidden');
+   }, 1000);
+});
+
+const menuItems = document.querySelectorAll('.menu-item');
+const contentSections = document.querySelectorAll('.content-section');
+const menuGrid = document.getElementById('menuGrid');
+const mainHeader = document.getElementById('mainHeader');
+
+menuItems.forEach(item => {
+
+   item.addEventListener('click', () => {
+
+      const sectionId = item.dataset.section;
+
+      menuGrid.style.display = 'none';
+      mainHeader.style.display = 'none';
+
+      contentSections.forEach(section => {
+         section.classList.remove('active');
+      });
+
+      document.getElementById(sectionId).classList.add('active');
+
+   });
+
+});
+
+function backToMenu() {
+
+   contentSections.forEach(section => {
+      section.classList.remove('active');
+   });
+
+   menuGrid.style.display = 'grid';
+   mainHeader.style.display = 'block';
+
+}
+
+</script>
+
+</body>
+</html>
